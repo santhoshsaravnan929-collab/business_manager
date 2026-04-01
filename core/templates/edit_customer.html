@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Edit Customer</h2>
+
+<form method="POST">
+{% csrf_token %}
+<input name="name" value="{{ c.name }}" class="form-control mb-2">
+<input name="phone" value="{{ c.phone }}" class="form-control mb-2">
+<input name="email" value="{{ c.email }}" class="form-control mb-2">
+<button class="btn btn-success">Update</button>
+</form>
+
+{% endblock %}
